@@ -44,12 +44,11 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 ## Keybindings
 
 <div align="center">
-
 ## For Hyprland Window session: 
 | Keys | Action |
 | :--- | :--- |
 | <kbd>Super</kbd> + <kbd></kbd> | Close focused window|
-| <kbd>Super</kbd> + <kbd>Del</kbd> | Kill Hyprland session |
+| <kbd>Super</kbd> + <kbd>Del</kbd> | Close Hyprland session |
 | <kbd>Super</kbd> + <kbd>W</kbd> | Toggle the window between focus and float |
 | <kbd>Super</kbd> + <kbd>G</kbd> | Toggle the window between focus and group |
 | <kbd>Alt</kbd> + <kbd>Enter</kbd> | Toggle the window between focus and fullscreen |
