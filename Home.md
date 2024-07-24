@@ -47,7 +47,7 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 
 | Keys | Action |
 | :--- | :--- |
-| <kbd>Super</kbd> + <kbd>Q</kbd><br><kbd>Alt</kbd> + <kbd>F4</kbd> | Close focused window|
+| <kbd>Super</kbd> + <kbd>Q</kbd><br><kbd> | Close focused window|
 | <kbd>Super</kbd> + <kbd>Del</kbd> | Kill Hyprland session |
 | <kbd>Super</kbd> + <kbd>W</kbd> | Toggle the window between focus and float |
 | <kbd>Super</kbd> + <kbd>G</kbd> | Toggle the window between focus and group |
