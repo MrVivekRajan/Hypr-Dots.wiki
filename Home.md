@@ -87,11 +87,10 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 | <kbd>SUPER</kbd> + <kbd>P</kbd> | For selecting area for screenshot |
 | <kbd>PrtScn</kbd> | For screenshot of current screen | 
  
-## Window
+## Window and Workspaces
 | Keys | Action |
 | :--- | :--- |
 | <kbd>Super</kbd> + <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> | Move window focus |
-| <kbd>Alt</kbd> + <kbd>Tab</kbd> | Change window focus |
-| <kbd>Super</kbd> + <kbd>[0-9]</kbd> | Switch workspaces |
+| <kbd>Super</kbd> + <kbd>[0-5]</kbd> | Switch between workspaces |
 | <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>←</kbd><kbd>→</kbd> | Switch workspaces to a relative workspace 
 </div>
