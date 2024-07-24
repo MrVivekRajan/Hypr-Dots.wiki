@@ -37,7 +37,9 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 
 • [Spicetify](https://github.com/spicetify/cli) : Used for customizing spotify.
 
-• [Betterdiscord](https://github.com/BetterDiscord/BetterDiscord) Used for customizing discord.
+• [Betterdiscord](https://github.com/BetterDiscord/BetterDiscord) : Used for customizing discord.
+
+• [Zsh](https://github.com/ohmyzsh/ohmyzsh) : Used as a shell.
 
 ## Keybindings
 
