@@ -9,7 +9,17 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 
 • [Waybar](https://github.com/Alexays/Waybar) : The bar which is present either in the top or the bottom depending upon the theme are            made using this.
 
-•
+• [Wlogout](https://github.com/ArtsyMacaw/wlogout) : Logout menu used in some themes.
+
+• [Rofi](https://github.com/davatorium/rofi) : Used for launching applications.
+
+• []()
+
+• []()
+
+• []()
+
+• []()
 ## Keybindings
 
 
