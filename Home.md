@@ -96,4 +96,6 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd><kbd>R</kbd><kbd>U</kbd><kbd>D</kbd> | Move Windows |
 | <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>[0-5]</kbd> | Move active windows to a workspace |
 | <kbd>Super</kbd> + <kbd>Alt</kbd> + <kbd>[0-5]</kbd> | Move windows to a workspace |
+| <kbd>Super</kbd> + <kbd>MouseClick> | Move/Resize windows |
+| <kbd>Super</kbd> + <kbd>MouseScroll> | Scroll through existing workspaces |
 </div>
