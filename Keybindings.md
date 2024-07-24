@@ -1,5 +1,3 @@
-## Keybindings
-
 <div align="center">
 
 ## Hyprland Window Session Shortcuts: 
