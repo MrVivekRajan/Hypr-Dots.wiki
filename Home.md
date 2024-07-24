@@ -71,14 +71,12 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 ## Audio Controls: 
 | Keys | Action |
 | :--- | :--- |
-| <kbd><kbd>F5</kbd> | For opening Kitty |
-| <kbd><kbd>F6</kbd> | For opening Dolphin |
-| <kbd>Super</kbd> + <kbd>F</kbd> | For opening Firefox |
-| <kbd>Super</kbd> + <kbd>D</kbd> | For opening Discord |
-| <kbd>SUPER</kbd> + <kbd>0</kbd> | For opening Obs |
-| <kbd>Super</kbd> + <kbd>V</kbd> | For opening Vscode |
-| <kbd>Super</kbd> + <kbd>S</kbd> | For opening Spotify |
-| <kbd>Super</kbd> + <kbd>R</kbd> | For opening and closing Rofi |
-| <kbd>Super</kbd> + <kbd>L</kbd> | For opening Hyprlock |
-| <kbd>SUPER</kbd> + <kbd>M</kbd> | For launching eww widgets |
+| <kbd><kbd>F5</kbd> | For muting Speaker |
+| <kbd><kbd>F6</kbd> | For Decreasing Volume |
+| <kbd><kbd>F7</kbd> | For Increasing Volume |
+| <kbd><kbd>F8</kbd> | For playing previous |
+| <kbd><kbd>F9</kbd> | For playing/pausing |
+| <kbd><kbd>F10</kbd> | For playing next |
+| <kbd><kbd>F11</kbd> | For muting microphone |
+
 </div>
