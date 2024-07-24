@@ -79,4 +79,9 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 | <kbd><kbd>F10</kbd> | For playing next |
 | <kbd><kbd>F11</kbd> | For muting microphone |
 
+## Brightness Controls: 
+| Keys | Action |
+| :--- | :--- |
+| <kbd><kbd>F2</kbd> | For Decreasing brightness |
+| <kbd><kbd>F3</kbd> | For Increasing brightness |
 </div>
