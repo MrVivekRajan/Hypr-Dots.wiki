@@ -33,13 +33,12 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 
 • [Blueman](https://github.com/blueman-project/blueman) : Used as a bluetooth manager.
 
-• [Mousepad]()
+• [Vscode](https://github.com/microsoft/vscode) : Used as a text editor.
 
-• [Vscode]()
+• [Spicetify](https://github.com/spicetify/cli) : Used for customizing spotify.
 
-• [Spicetify]()
+• [Betterdiscord](https://github.com/BetterDiscord/BetterDiscord) Used for customizing discord.
 
-• [Betterdiscord]()
 ## Keybindings
 
 
