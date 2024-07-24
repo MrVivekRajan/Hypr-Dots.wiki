@@ -43,8 +43,6 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 
 ## Keybindings
 
-## Keybindings
-
 <div align="center">
 
 | Keys | Action |
