@@ -89,6 +89,7 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
  
 ## Window
 | Keys | Action |
+| :--- | :--- |
 | <kbd>Super</kbd> + <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> | Move window focus |
 | <kbd>Alt</kbd> + <kbd>Tab</kbd> | Change window focus |
 | <kbd>Super</kbd> + <kbd>[0-9]</kbd> | Switch workspaces |
