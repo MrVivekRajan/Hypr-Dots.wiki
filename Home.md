@@ -48,7 +48,7 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 ## Hyprland Window Session Shortcuts: 
 | Keys | Action |
 | :--- | :--- |
-| <kbd>Super</kbd> + <kbd></kbd> | Close focused window|
+| <kbd>Super</kbd> + <kbd>Q</kbd> | Close focused window|
 | <kbd>Super</kbd> + <kbd>Del</kbd> | Close Hyprland session |
 | <kbd>Super</kbd> + <kbd>W</kbd> | Toggle the window between focus and float |
 | <kbd>Super</kbd> + <kbd>G</kbd> | Toggle the window between focus and group |
@@ -57,9 +57,14 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 ## Application Shortcuts: 
 | Keys | Action |
 | :--- | :--- |
-| <kbd>Super</kbd> + <kbd></kbd> | Close focused window|
-| <kbd>Super</kbd> + <kbd>Del</kbd> | Close Hyprland session |
-| <kbd>Super</kbd> + <kbd>W</kbd> | Toggle the window between focus and float |
-| <kbd>Super</kbd> + <kbd>G</kbd> | Toggle the window between focus and group |
-| <kbd>Alt</kbd> + <kbd>Enter</kbd> | Toggle the window between focus and fullscreen |
+| <kbd>Super</kbd> + <kbd>T</kbd> | For opening Kitty |
+| <kbd>Super</kbd> + <kbd>E</kbd> | For opening Dolphin |
+| <kbd>Super</kbd> + <kbd>F</kbd> | For opening Firefox |
+| <kbd>Super</kbd> + <kbd>D</kbd> | For opening Discord |
+| <kbd>SUPER</kbd> + <kbd>0</kbd> | For opening Obs |
+| <kbd>Super</kbd> + <kbd>V</kbd> | For opening Vscode |
+| <kbd>Super</kbd> + <kbd>S</kbd> | For opening Spotify |
+| <kbd>Super</kbd> + <kbd>R</kbd> | For opening and closing Rofi |
+| <kbd>Super</kbd> + <kbd>L</kbd> | For opening Hyprlock |
+| <kbd>SUPER</kbd> + <kbd>M</kbd> | For launch eww widgets |
 </div>
