@@ -29,11 +29,17 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 
 • [Qt5ct](https://github.com/desktop-app/qt5ct) and [Qt6ct](https://github.com/trialuser02/qt6ct) : Used for configuration of Qt5 and Qt6 settings
 
-• [swww]()
+• [Swww](https://github.com/LGFae/swww) : Used for displaying wallpaper
 
-• []()
+• [Blueman](https://github.com/blueman-project/blueman) : Used as a bluetooth manager.
 
-• []()
+• [Mousepad]()
+
+• [Vscode]()
+
+• [Spicetify]()
+
+• [Betterdiscord]()
 ## Keybindings
 
 
