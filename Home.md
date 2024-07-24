@@ -17,6 +17,20 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 
 • [Neofetch](https://github.com/dylanaraps/neofetch) and [Nitch](https://github.com/ssleert/nitch) : Used for displaying all the information regarding software and hardware.
 
+• [Dolphin](https://github.com/KDE/dolphin) : Used as a file manager.
+
+• [Kvantum](https://github.com/tsujan/Kvantum/tree/master/Kvantum) : Theme Engine for Qt, used for applying dolphin theme.
+
+• [Btop](https://github.com/aristocratos/btop) : Used for showing the stats of processor, memory, disks, network and processes.
+
+• [Cava](https://github.com/karlstav/cava) : Used as an audio visualizer in some themes.
+
+• [Dunst](https://github.com/dunst-project/dunst) : Used for notifications purpose in some themes.
+
+• [Qt5ct](https://github.com/desktop-app/qt5ct) and [Qt6ct](https://github.com/trialuser02/qt6ct) : Used for configuration of Qt5 and Qt6 settings
+
+• [swww]()
+
 • []()
 
 • []()
