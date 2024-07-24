@@ -1,2 +1,2 @@
-# What is Hypr-Dots? 
+## What is Hypr-Dots? 
 
