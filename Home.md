@@ -45,7 +45,7 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 
 <div align="center">
 
-## For Hyprland Window session: 
+## Hyprland Window Session Shortcuts: 
 | Keys | Action |
 | :--- | :--- |
 | <kbd>Super</kbd> + <kbd></kbd> | Close focused window|
@@ -54,4 +54,12 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 | <kbd>Super</kbd> + <kbd>G</kbd> | Toggle the window between focus and group |
 | <kbd>Alt</kbd> + <kbd>Enter</kbd> | Toggle the window between focus and fullscreen |
 
+## Application Shortcuts: 
+| Keys | Action |
+| :--- | :--- |
+| <kbd>Super</kbd> + <kbd></kbd> | Close focused window|
+| <kbd>Super</kbd> + <kbd>Del</kbd> | Close Hyprland session |
+| <kbd>Super</kbd> + <kbd>W</kbd> | Toggle the window between focus and float |
+| <kbd>Super</kbd> + <kbd>G</kbd> | Toggle the window between focus and group |
+| <kbd>Alt</kbd> + <kbd>Enter</kbd> | Toggle the window between focus and fullscreen |
 </div>
