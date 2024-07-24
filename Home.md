@@ -81,10 +81,10 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 | <kbd><kbd>F10</kbd> | For playing next |
 | <kbd><kbd>F11</kbd> | For muting microphone |
 
-## ScreenShot Controls: 
+## ScreenShot Shortcut: 
 | Keys | Action |
 | :--- | :--- |
 | <kbd>SUPER</kbd> + <kbd>P</kbd> | For selecting area for screenshot |
-| <kbd>PrtScn</kbd> | For screenshot of current screen |
+| <kbd>PrtScn</kbd> | For screenshot of current screen | 
 
 </div>
