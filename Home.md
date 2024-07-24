@@ -92,5 +92,5 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 | :--- | :--- |
 | <kbd>Super</kbd> + <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> | Move window focus |
 | <kbd>Super</kbd> + <kbd>[0-5]</kbd> | Switch between workspaces |
-| <kbd>Super</kbd> + <kbd>Ctrl</kbd> + <kbd>←</kbd><kbd>→</kbd> | Switch workspaces to a relative workspace 
+| <kbd>Super</kbd> + <kbd>Shift</kbd> + <kbd>←</kbd><kbd>→</kbd><kbd>↑</kbd><kbd>↓</kbd> | Resize Windows | 
 </div>
