@@ -1,3 +1,3 @@
-Welcome to the Hypr-Dots wiki!
+# Welcome to the Hypr-Dots wiki!
 
 
