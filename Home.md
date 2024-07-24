@@ -68,9 +68,11 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 | <kbd>Super</kbd> + <kbd>L</kbd> | For opening Hyprlock |
 | <kbd>SUPER</kbd> + <kbd>M</kbd> | For launching eww widgets |
 
-## Audio Controls: 
+## Audio and Brightness Controls: 
 | Keys | Action |
 | :--- | :--- |
+| <kbd><kbd>F2</kbd> | For Decreasing brightness |
+| <kbd><kbd>F3</kbd> | For Increasing brightness |
 | <kbd><kbd>F5</kbd> | For muting Speaker |
 | <kbd><kbd>F6</kbd> | For Decreasing Volume |
 | <kbd><kbd>F7</kbd> | For Increasing Volume |
@@ -79,9 +81,10 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 | <kbd><kbd>F10</kbd> | For playing next |
 | <kbd><kbd>F11</kbd> | For muting microphone |
 
-## Brightness Controls: 
+## ScreenShot Controls: 
 | Keys | Action |
 | :--- | :--- |
-| <kbd><kbd>F2</kbd> | For Decreasing brightness |
-| <kbd><kbd>F3</kbd> | For Increasing brightness |
+| <kbd>SUPER</kbd> + <kbd>P</kbd> | For selecting area for screenshot |
+| <kbd>PrtScn</kbd> | For screenshot of current screen |
+
 </div>
