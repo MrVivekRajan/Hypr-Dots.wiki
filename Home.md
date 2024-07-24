@@ -66,5 +66,5 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 | <kbd>Super</kbd> + <kbd>S</kbd> | For opening Spotify |
 | <kbd>Super</kbd> + <kbd>R</kbd> | For opening and closing Rofi |
 | <kbd>Super</kbd> + <kbd>L</kbd> | For opening Hyprlock |
-| <kbd>SUPER</kbd> + <kbd>M</kbd> | For launch eww widgets |
+| <kbd>SUPER</kbd> + <kbd>M</kbd> | For launching eww widgets |
 </div>
