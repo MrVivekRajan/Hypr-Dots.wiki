@@ -44,6 +44,7 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 ## Keybindings
 
 <div align="center">
+
 ## For Hyprland Window session: 
 | Keys | Action |
 | :--- | :--- |
