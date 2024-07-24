@@ -3,5 +3,6 @@
 
 ## Keybindings
 
-## Software - Used
+
+## Applications - Used
 
