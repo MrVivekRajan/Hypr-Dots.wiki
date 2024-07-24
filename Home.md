@@ -5,7 +5,9 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 ## Applications - Used
 • [Eww](https://github.com/elkowar/eww) : Most of the widgets shown in the themes are made using this.
 
-• [Waybar](https://github.com/Alexays/Waybar) : The bar which is present either in the top or the bottom depending upon the themes are            made using this.
+• [Gnome-Control-Center](https://archlinux.org/packages/extra/x86_64/gnome-control-center/) : This is required for the proper functioning of control centers made using Eww.
+
+• [Waybar](https://github.com/Alexays/Waybar) : The bar which is present either in the top or the bottom depending upon the theme are            made using this.
 
 •
 ## Keybindings
