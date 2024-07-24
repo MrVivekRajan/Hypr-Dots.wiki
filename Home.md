@@ -13,9 +13,9 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 
 • [Rofi](https://github.com/davatorium/rofi) : Used for launching applications.
 
-• []()
+• [Kitty](https://github.com/kovidgoyal/kitty) : Used as a terminal in themes.
 
-• []()
+• [Neofetch](https://github.com/dylanaraps/neofetch) and [Nitch](https://github.com/ssleert/nitch) : Used for displaying all the information regarding software and hardware.
 
 • []()
 
