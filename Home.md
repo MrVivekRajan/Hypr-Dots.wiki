@@ -40,3 +40,5 @@ Here at Hypr-Dots you will find dot/config file for such amazing, cool, minimal 
 • [Betterdiscord](https://github.com/BetterDiscord/BetterDiscord) : Used for customizing discord.
 
 • [Zsh](https://github.com/ohmyzsh/ohmyzsh) : Used as a shell.
+
+• [Pyhon-Requests](Zsh](https://archlinux.org/packages/extra/any/python-requests/): Used in many scripts
